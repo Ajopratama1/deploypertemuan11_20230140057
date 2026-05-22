@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Pertemuan 11</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="home-container">
+    <div class="home-header">
+        <h1>Pertemuan <span class="r">1</span><span class="y">1</span></h1>
+        <a th:href="@{/logout}" class="btn-secondary">Logout</a>
+    </div>
+
+    <div class="glass-card profile-card">
+        <h2 style="margin-bottom: 1.5rem; color: var(--g-blue);">
+            <span class="dot-green"></span> Dashboard Profil
+        </h2>
+
+        <div class="profile-item">
+            <div class="profile-label">Username</div>
+            <div class="profile-value" th:text="${user.username}"></div>
+        </div>
+
+        <div class="profile-item">
+            <div class="profile-label">Nama</div>
+            <div class="profile-value" th:text="${profile.nama}"></div>
+        </div>
+
+        <div class="profile-item">
+            <div class="profile-label">Alamat</div>
+            <div class="profile-value" th:text="${profile.alamat}"></div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
