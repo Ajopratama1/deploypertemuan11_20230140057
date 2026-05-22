@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  mysql-db:
+    image: mysql:8.0
+    container_name: mysql-db
+    environment:
+      MYSQL_ROOT_PASSWORD: Ajo010505
+      MYSQL_DATABASE: praktikum_db
+    ports:
+      - "3309:3306"
+
+  kontainer-pertemuan11:
+    image: pertemuan11-app
+    container_name: kontainer-pertemuan11
+    ports:
+      - "8081:8080"
+    depends_on:
+      - mysql-db
